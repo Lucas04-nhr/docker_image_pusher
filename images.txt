@@ -1,6 +1,5 @@
 calciumion/new-api:latest
-calciumion/new-api:v1.0.0-rc.50
-calciumion/new-api:v1.0.0-rc.51
+calciumion/new-api:v1.0.0-rc.52
 
 hagb/docker-easyconnect
 hagb/docker-easyconnect:7.6.7
@@ -14,7 +13,6 @@ openlistteam/openlist:latest-aio
 openlistteam/openlist:beta-aio
 openlistteam/openlist:v4.2.9-aio
 
-1panel/openresty:1.31.8.1-2-2-noble-amd64
 1panel/openresty:1.31.9.1-2-1-noble-amd64
 
 redis:latest
@@ -43,7 +41,9 @@ ghcr.io/lakr233/assppweb:latest
 ghcr.io/lakr233/assppweb:0.1.0
 
 ghcr.io/moesnow/march7thassistant:latest
-ghcr.io/moesnow/march7thassistant:v2026.11.23
+ghcr.io/moesnow/march7thassistant:v2026.11.28
+ghcr.io/moesnow/march7thassistant:v2026.11.29
+ghcr.io/moesnow/march7thassistant:v2026.11.30
 
 ghcr.io/pocket-id/pocket-id
 ghcr.io/pocket-id/pocket-id:next
@@ -51,4 +51,6 @@ ghcr.io/pocket-id/pocket-id:v2
 ghcr.io/pocket-id/pocket-id:v2.19.3
 
 ghcr.io/vert-sh/vert:latest
-ghcr.io/vert-sh/vert:sha-257bcb3
+ghcr.io/vert-sh/vert:sha-7dfb913
+ghcr.io/vert-sh/vert:sha-35ebeb1
+ghcr.io/vert-sh/vert:sha-9d2c9d8
