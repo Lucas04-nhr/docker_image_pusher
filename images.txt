@@ -23,6 +23,10 @@ redis:8.12.1-trixie
 spotdl/spotify-downloader:latest
 spotdl/spotify-downloader:v4.6.0
 
+tobyxdd/hysteria:latest
+tobyxdd/hysteria:v2
+tobyxdd/hysteria:v2.14.0
+
 vaultwarden/server:latest
 vaultwarden/server:alpine
 vaultwarden/server:testing
