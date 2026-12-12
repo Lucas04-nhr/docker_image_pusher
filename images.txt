@@ -17,8 +17,8 @@ openlistteam/openlist:v4.2.9-aio
 
 redis:latest
 redis:trixie
-redis:8.12.1
-redis:8.12.1-trixie
+redis:8.12.2
+redis:8.12.2-trixie
 
 spotdl/spotify-downloader:latest
 spotdl/spotify-downloader:v4.6.0
@@ -45,8 +45,8 @@ ghcr.io/lakr233/assppweb:latest
 ghcr.io/lakr233/assppweb:0.1.0
 
 ghcr.io/moesnow/march7thassistant:latest
-ghcr.io/moesnow/march7thassistant:v2026.12.8
-ghcr.io/moesnow/march7thassistant:v2026.12.9
+ghcr.io/moesnow/march7thassistant:v2026.12.10
+ghcr.io/moesnow/march7thassistant:v2026.12.12
 
 ghcr.io/pocket-id/pocket-id
 ghcr.io/pocket-id/pocket-id:next
