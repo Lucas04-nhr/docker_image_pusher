@@ -50,7 +50,7 @@ ghcr.io/moesnow/march7thassistant:v2026.12.16
 ghcr.io/pocket-id/pocket-id
 ghcr.io/pocket-id/pocket-id:next
 ghcr.io/pocket-id/pocket-id:v3
-ghcr.io/pocket-id/pocket-id:v3.1.0
+ghcr.io/pocket-id/pocket-id:v3.2.0
 
 ghcr.io/vert-sh/vert:latest
 ghcr.io/vert-sh/vert:sha-9d2c9d8
