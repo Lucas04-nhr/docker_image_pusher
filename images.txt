@@ -31,7 +31,7 @@ vaultwarden/server:latest
 vaultwarden/server:alpine
 vaultwarden/server:testing
 vaultwarden/server:testing-alpine
-vaultwarden/server:1.37.5-alpine
+vaultwarden/server:1.38.0-alpine
 
 ghcr.io/alam00000/bentopdf:latest
 ghcr.io/alam00000/bentopdf:edge
@@ -50,7 +50,7 @@ ghcr.io/moesnow/march7thassistant:v2026.12.16
 ghcr.io/pocket-id/pocket-id
 ghcr.io/pocket-id/pocket-id:next
 ghcr.io/pocket-id/pocket-id:v3
-ghcr.io/pocket-id/pocket-id:v3.2.0
+ghcr.io/pocket-id/pocket-id:v3.3.0
 
 ghcr.io/vert-sh/vert:latest
 ghcr.io/vert-sh/vert:sha-9d2c9d8
