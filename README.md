@@ -79,3 +79,7 @@ xiaoyaliu/alist
 修改/.github/workflows/docker.yaml文件
 添加 schedule即可定时执行(此处cron使用UTC时区)
 ![](doc/定时执行.png)
+
+### 自动更新镜像标签
+/.github/workflows/update-tags.yaml 每天检查一次images.txt中固定版本的标签，有新版本时由github-actions[bot]提交到main，并触发镜像同步<br>
+默认只在当前主版本内更新，出现新的主版本时仅在运行记录中提示。个别镜像的规则在/.github/scripts/update_tags.py中设置<br>

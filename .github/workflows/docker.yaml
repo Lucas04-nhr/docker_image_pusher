@@ -18,6 +18,9 @@ on:
       timezone: "Europe/Copenhagen"
   push:
     branches: [main]
+  # Sent by update-tags.yaml after it commits new tags.
+  repository_dispatch:
+    types: [sync-images]
 
 # Overlapping runs push the same blobs to the same repository at the same time, which stalls uploads.
 # A newer pending run replaces an older pending one; it re-checks every image, so nothing is lost.
