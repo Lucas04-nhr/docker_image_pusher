@@ -1,5 +1,5 @@
 calciumion/new-api:latest
-calciumion/new-api:v1.0.0-rc.53
+calciumion/new-api:v1.0.0
 
 hagb/docker-easyconnect
 hagb/docker-easyconnect:7.6.7
