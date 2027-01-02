@@ -25,7 +25,7 @@ spotdl/spotify-downloader:v4.6.0
 
 tobyxdd/hysteria:latest
 tobyxdd/hysteria:v2
-tobyxdd/hysteria:v2.14.1
+tobyxdd/hysteria:v2.14.2
 
 vaultwarden/server:latest
 vaultwarden/server:alpine
